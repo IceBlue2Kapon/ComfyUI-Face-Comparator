@@ -12,7 +12,7 @@ class FaceComparator:
     def __init__(self):
         # 將模型加載放在構造函數中，確保只在啟動時加載一次
         print("InsightFace: Initializing FaceAnalysis model...")
-        self.app = insightface.app.FaceAnalysis(name='buffalo_l', root='~/.insightface', providers=['CPUExecutionProvider'])
+        self.app = insightface.app.FaceAnalysis(name='buffalo_l', root='~/.insightface', providers=['CUDAExecutionProvider'])
         self.app.prepare(ctx_id=-1, det_size=(640, 640))
         print("InsightFace: Model prepared.")
 

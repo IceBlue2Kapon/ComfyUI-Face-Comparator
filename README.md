@@ -1,18 +1,18 @@
 # ComfyUI-Face-Comparator
-A ComfyUI custom node for detecting the similarity between two faces
 
-# Install
+A custom node for [ComfyUI](https://github.com/comfyanonymous/ComfyUI) that compares two faces using [InsightFace](https://github.com/deepinsight/insightface).
 
-This node is based on insightface, the model of "buffalo_l" will be automatically downloaded the first time you run it.
+## Features
+
+- Detects faces in two input images
+- Extracts facial embeddings using InsightFace
+- Computes cosine similarity between embeddings
+- Returns similarity score and boolean match result
+- GPU-accelerated via ONNXRuntime
+
+## Installation
+
+Clone this repository into your `ComfyUI/custom_nodes/` directory:
 
 ```bash
-cd comfyUI/custom_nodes
 git clone https://github.com/fr0nky0ng/ComfyUI-Face-Comparator.git
-cd ComfyUI-Face-Comparator
-pip install -r requirements.txt
-```
-
-# Note
-The default cosine similarity threshold is 0.65. The higher the score, the more similar they are. You can adjust this threshold to meet your needs.
-
-<img width="634" height="485" alt="image" src="examples/snapshot.png" />

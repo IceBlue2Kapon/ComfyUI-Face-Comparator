@@ -1,0 +1,12 @@
+[project]
+name = "ComfyUI-Face-Comparator"
+version = "1.0.0"
+description = "A ComfyUI node to compare two faces using InsightFace"
+authors = ["fr0nky0ng"]
+dependencies = [
+    "insightface==0.7.3",
+    "onnxruntime",
+    "opencv-python",
+    "numpy",
+    "torch"
+]
